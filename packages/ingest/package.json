@@ -1,0 +1,56 @@
+{
+  "name": "@wiki.org.ai/ingest",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Data ingestion scripts for Wikidata dumps - optimized for Cloudflare Workers",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./indexes/external-ids": {
+      "types": "./dist/indexes/external-ids/index.d.ts",
+      "import": "./dist/indexes/external-ids/index.js"
+    }
+  },
+  "bin": {
+    "wikidata-ingest": "./dist/cli.js",
+    "external-ids": "./dist/indexes/external-ids/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "ingest": "npx tsx src/cli.ts ingest",
+    "download": "npx tsx src/cli.ts download",
+    "manifest": "npx tsx src/cli.ts manifest",
+    "convert": "npx tsx src/cli.ts convert",
+    "stats": "npx tsx src/cli.ts stats",
+    "external-ids": "npx tsx src/indexes/external-ids/cli.ts",
+    "external-ids:build": "npx tsx src/indexes/external-ids/cli.ts build",
+    "external-ids:lookup": "npx tsx src/indexes/external-ids/cli.ts lookup",
+    "external-ids:stats": "npx tsx src/indexes/external-ids/cli.ts stats"
+  },
+  "dependencies": {
+    "@wiki.org.ai/types": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "keywords": [
+    "wikidata",
+    "ingest",
+    "parquet",
+    "cloudflare",
+    "workers"
+  ],
+  "license": "MIT"
+}

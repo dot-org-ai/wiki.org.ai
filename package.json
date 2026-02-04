@@ -1,0 +1,33 @@
+{
+  "name": "wiki.org.ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Wikidata on ParqueDB - A high-performance Wikidata API",
+  "scripts": {
+    "build": "pnpm -r run build",
+    "build:types": "pnpm --filter @wiki.org.ai/types build",
+    "build:ingest": "pnpm --filter @wiki.org.ai/ingest build",
+    "build:client": "pnpm --filter @wiki.org.ai/client build",
+    "build:worker": "pnpm --filter @wiki.org.ai/worker build",
+    "dev": "pnpm --filter @wiki.org.ai/worker dev",
+    "deploy": "npx tsx scripts/deploy.ts",
+    "deploy:staging": "npx tsx scripts/deploy.ts --env staging",
+    "deploy:production": "npx tsx scripts/deploy.ts --env production",
+    "deploy:dry-run": "npx tsx scripts/deploy.ts --dry-run",
+    "upload-assets": "npx tsx scripts/upload-assets.ts",
+    "generate-manifest": "npx tsx scripts/generate-manifest.ts",
+    "typecheck": "tsc --build",
+    "clean": "pnpm -r run clean && rm -rf node_modules",
+    "test": "pnpm -r run test"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.14.0"
+}

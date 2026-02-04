@@ -1,0 +1,79 @@
+{
+  "version": "2026-02-04-staging",
+  "generatedAt": "2026-02-04T00:00:00.000Z",
+  "totalEntities": 3,
+  "totalSizeBytes": 5000,
+  "totalFiles": 2,
+  "partitions": {
+    "scholarly": {
+      "files": [],
+      "count": 0,
+      "sizeBytes": 0,
+      "ranges": []
+    },
+    "humans": {
+      "files": ["humans/0000.parquet"],
+      "count": 2,
+      "sizeBytes": 3000,
+      "ranges": [
+        { "file": "humans/0000.parquet", "startId": 1, "endId": 999999 }
+      ]
+    },
+    "taxons": {
+      "files": [],
+      "count": 0,
+      "sizeBytes": 0,
+      "ranges": []
+    },
+    "places": {
+      "files": [],
+      "count": 0,
+      "sizeBytes": 0,
+      "ranges": []
+    },
+    "astronomical": {
+      "files": [],
+      "count": 0,
+      "sizeBytes": 0,
+      "ranges": []
+    },
+    "organizations": {
+      "files": [],
+      "count": 0,
+      "sizeBytes": 0,
+      "ranges": []
+    },
+    "works": {
+      "files": [],
+      "count": 0,
+      "sizeBytes": 0,
+      "ranges": []
+    },
+    "general": {
+      "files": [],
+      "count": 0,
+      "sizeBytes": 0,
+      "ranges": []
+    }
+  },
+  "properties": {
+    "file": "properties/all.parquet",
+    "count": 1,
+    "sizeBytes": 2000
+  },
+  "externalIds": {
+    "properties": {}
+  },
+  "geo": {
+    "cells": {}
+  },
+  "search": {
+    "languages": {
+      "en": {
+        "files": [],
+        "count": 0
+      }
+    }
+  },
+  "typeInstances": {}
+}

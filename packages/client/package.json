@@ -1,0 +1,42 @@
+{
+  "name": "@wiki.org.ai/client",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "ParqueDB client SDK for Wikidata",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "vitest run --config vitest.config.ts src/__tests__/e2e.test.ts"
+  },
+  "dependencies": {
+    "@dotdo/cache": "workspace:*",
+    "@dotdo/client": "workspace:*",
+    "@wiki.org.ai/types": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.6.1"
+  },
+  "keywords": [
+    "wikidata",
+    "client",
+    "sdk",
+    "parquedb"
+  ],
+  "license": "MIT"
+}
