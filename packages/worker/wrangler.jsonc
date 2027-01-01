@@ -6,6 +6,7 @@
 
   "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
   "name": "wiki-org-ai",
+  "account_id": "b6641681fe423910342b9ffa1364c76d",
   "main": "src/index.ts",
   "compatibility_date": "2026-01-30",
   "compatibility_flags": ["nodejs_compat"],
@@ -75,28 +76,24 @@
     "production": {
       "vars": {
         "ENVIRONMENT": "production",
-        "ASSETS_BASE_URL": "https://wiki.org.ai"
+        "ASSETS_BASE_URL": "https://cdn.workers.do/wiki"
       },
       "routes": [
         {
           "pattern": "wiki.org.ai/*",
-          "zone_name": "wiki.org.ai"
-        },
-        {
-          "pattern": "api.wiki.org.ai/*",
-          "zone_name": "wiki.org.ai"
+          "zone_name": "workers.do"
         }
       ]
     },
     "staging": {
       "vars": {
         "ENVIRONMENT": "staging",
-        "ASSETS_BASE_URL": "https://staging.wiki.org.ai"
+        "ASSETS_BASE_URL": "https://cdn.workers.do/wiki"
       },
       "routes": [
         {
-          "pattern": "staging.wiki.org.ai/*",
-          "zone_name": "wiki.org.ai"
+          "pattern": "wiki-staging.workers.do/*",
+          "zone_name": "workers.do"
         }
       ]
     },
